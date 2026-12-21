@@ -17,9 +17,9 @@ ujian kompetensi.</p>
 - [unduh project](https://github.com/ma-mur/ujikom/archive/main.zip) kemudian extract atau bisa dengan mengclone ke laptop Anda.
 - buka terminal dan arahkan ke directory project tersebut.
 - jalan kan perintah <code>composer install</code> pada terminal
-- setelah selesai jalankan perintah <code>php artisan key:generate</code>
 - untuk mempersiapkan database terdapat 2 cara, pertama dengan mengimportkan file <code>.sql (app_ujikom.sql)</code> yang terdapat pada project dan yang kedua dengan menggunakan perintah <code>php artisan migrate</code> pada terminal.
 - copy file <code>.env.example</code> dan ubah menjadi <code>.env</code>
+- setelah selesai jalankan perintah <code>php artisan key:generate</code>
 - ubah file <code>.env</code> untuk mengkonfigurasikan database.
 - jalankan perintah <code>php artisan storage:link</code> untuk membuat symbolic link agar file dapat diakses oleh public. Jika Anda lupa menjalankan perintah ini
   maka <b>foto</b> dan <b>ktp</b> peserta menjadi tidak bisa ditampilkan.
