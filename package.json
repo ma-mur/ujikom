@@ -16,6 +16,6 @@
         "resolve-url-loader": "^5.0.0"
     },
     "dependencies": {
-        "websocket-driver": "^0.8.0"
+        "websocket-driver": "^0.8.3"
     }
 }
