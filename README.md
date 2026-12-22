@@ -2,12 +2,11 @@
 
 <p align="center"><img src="public/images/index.png" width="50%"></p>
 
-<p><b>Aplikasi Pelaksanaan Uji Kompetensi</b> adalah Aplikasi berbasis web yang digunakan untuk mempermudah bagi orang-orang yang ingin melakukan
-ujian kompetensi.</p>
+<p><b>Aplikasi Pendaftaran Pelaksanaan Uji Kompetensi</b> adalah Aplikasi berbasis web yang digunakan untuk mempermudah bagi orang-orang yang ingin mendaftar untuk melakukan ujian kompetensi yang diselenggarakan pihak kampus.</p>
     
 ## Kebutuhan
 
-- PHP Version >= 7.3
+- PHP Version >= 8.4
 - [Composer](https://getcomposer.org/download/)
 - Apache (Web Server)
 - Mysql (Database)
