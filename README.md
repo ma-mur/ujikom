@@ -1,8 +1,8 @@
-# <h1 align="center">Aplikasi Pelaksanaan Uji Kompetensi</h1>
+# <h1 align="center">Aplikasi Pendaftaran Pelaksanaan Uji Kompetensi</h1>
 
 <p align="center"><img src="public/images/index.png" width="50%"></p>
 
-<p><b>Aplikasi Pendaftaran Pelaksanaan Uji Kompetensi</b> adalah Aplikasi berbasis web yang digunakan untuk mempermudah bagi orang-orang yang ingin mendaftar untuk melakukan ujian kompetensi yang diselenggarakan pihak kampus.</p>
+<p><b>Aplikasi Pendaftaran Pelaksanaan Uji Kompetensi</b> adalah Aplikasi berbasis web yang digunakan untuk mempermudah bagi orang-orang yang ingin mendaftar untuk melakukan ujian kompetensi yang diselenggarakan pihak kampus. Para pendaftar bisa melihat informasi ujian kompetensi yang diselenggarakan.</p>
     
 ## Kebutuhan
 
